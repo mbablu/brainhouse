@@ -1,5 +1,6 @@
 
 import { Geist, Geist_Mono } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 import Header from "./../components/header";
 import Footer from "./../components/footer";
@@ -31,6 +32,12 @@ export default function RootLayout({ children }) {
         <Header></Header>
         {children}
         <Footer></Footer>
+        <Script
+          src="https://insowebsite.duckdns.org/crm/assets/webcall/webcall.js"
+          data-key="fe935c5d7d2151a4e9e6"
+          data-number="09617391999"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );

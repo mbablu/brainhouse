@@ -209,7 +209,7 @@ const Header = () => {
                 >
                   About Us
                 </Link>
-              <Link href="/contact-us" className="bg-[#192da0] cursor-pointer text-[#fff] px-6 py-2 rounded-lg hover:bg-indigo-700 transition-colors font-semibold text-sm">Brainstorm</Link>
+              <Link href="/contact-us" className="bg-[#192da0] cursor-pointer text-[#fff] px-6 py-2 rounded-lg hover:bg-indigo-700 transition-colors font-semibold text-sm">Contact Us</Link>
             </nav>
 
             {/* Mobile Menu Button */}
@@ -369,7 +369,7 @@ const Header = () => {
               >
                 About Us
               </Link>
-            <Link href="/contact-us" className="bg-[#192da0] mt-7 cursor-pointer text-white px-6 py-2 rounded-lg hover:bg-indigo-700 transition-colors font-semibold text-sm w-full block text-center">Brainstorm</Link>
+            <Link href="/contact-us" className="bg-[#192da0] mt-7 cursor-pointer text-white px-6 py-2 rounded-lg hover:bg-indigo-700 transition-colors font-semibold text-sm w-full block text-center">Contact Us</Link>
           </nav>
         </div>
       </div>

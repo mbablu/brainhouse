@@ -93,6 +93,7 @@ export default function ContactUs() {
 At Brainhouse, we co-create AI-driven ecosystems tailored to your vision, whether you're scaling with cloud-native architectures, deploying autonomous agents, or activating predictive insights. Our team of AI architects, data scientists, and cloud strategists bring deep tech and deep listening to every engagement. We don’t force solutions—we shape them around your goals. Let’s train a smarter future, together.
                     </p>
                     <dl className="mt-10 space-y-4 text-base/7 text-gray-300">
+                    <h3 className='font-bold'>Canada Office:</h3>
                     <div className="flex gap-x-4">
                         <dt className="flex-none">
                         <span className="sr-only">Address</span>
@@ -123,6 +124,44 @@ At Brainhouse, we co-create AI-driven ecosystems tailored to your vision, whethe
                         <dd>
                         <a href="mailto:info@brainhouse.ai" className="hover:text-white">
                             info@brainhouse.ai
+                        </a>
+                        </dd>
+                    </div>
+                    </dl>
+
+                    <dl className="mt-10 space-y-4 text-base/7 text-gray-300">
+                    <h3 className='font-bold'>Bangladesh Office:</h3>
+                    <div className="flex gap-x-4">
+                        <dt className="flex-none">
+                        <span className="sr-only">Address</span>
+                        <BuildingOffice2Icon aria-hidden="true" className="h-7 w-6 text-gray-400" />
+                        </dt>
+                        <dd>
+                        Brainhouse Technologies Ltd.<br/>
+                        3D Kawran Bazar<br/>
+                        Level 7, 7/12<br/>
+                        Tejgaon, Dhaka 1215 <br/>
+                        </dd>
+                    </div>
+                    <div className="flex gap-x-4">
+                        <dt className="flex-none">
+                        <span className="sr-only">Telephone</span>
+                        <PhoneIcon aria-hidden="true" className="h-7 w-6 text-gray-400" />
+                        </dt>
+                        <dd>
+                        <a href="tel:09617391999" className="hover:text-white">
+                            09617391999
+                        </a>
+                        </dd>
+                    </div>
+                    <div className="flex gap-x-4">
+                        <dt className="flex-none">
+                        <span className="sr-only">Email</span>
+                        <EnvelopeIcon aria-hidden="true" className="h-7 w-6 text-gray-400" />
+                        </dt>
+                        <dd>
+                        <a href="mailto:Support@RetailMAN.ai" className="hover:text-white">
+                            Support@RetailMAN.ai
                         </a>
                         </dd>
                     </div>
